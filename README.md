@@ -12,7 +12,6 @@ I'm a business student transitioning into data analytics and operations roles. I
 - 💼 Ex-Intern @ **Havells India Ltd** — Field market research, distributor mapping, Western UP Region
 - 📊 Building a portfolio in **Excel, Data Analytics & Business Intelligence**
 - 🎯 Targeting roles in: **Data Analytics | Business Operations | Business Analysis**
-- 📝 Preparing for **SBI PO 2026**
 - 🌐 Languages: English, Hindi, Urdu
 
 ---
